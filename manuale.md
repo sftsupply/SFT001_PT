@@ -1,32 +1,30 @@
-# SFT001 Express - Building instruction
-
-How to.
-
----
+# SFT001 Express — Building Instructions
 
 ## Step 01
 
-![Step 01](svg/1.
-svg)
+!\[Step 01](svg/1.svg)
 
-**Pezzi necessari:**
-- 2x Vite M3x10
-- 1x Staffa L
+*Components:*\*
 
-**Istruzioni:**
-Inserire la staffa L nel foro superiore e fissare con le viti M3x10.
+* 2x Pin
+* 1x M3 rivet
+* 1x Frame
 
----
+**NOTES:**
+
+\---
 
 ## Step 02
 
-![Step 02](svg/2.svg)
+!\[Step 02](svg/2.svg)
 
-**Pezzi necessari:**
-- 1x Piastra base
-- 4x Dado M3
+**Components:**
 
-**Istruzioni:**
-Posizionare la piastra base e bloccarla con i dadi M3 sui quattro angoli.
+* 4x Cross Axle
+* 8x Stuck spacer
+* 8x Half spacer
 
----
+**Notes:**
+Repeat assembly on all 4 corners.
+
+\---
